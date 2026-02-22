@@ -1,0 +1,9 @@
+# Pro Trading Terminal v2 — SOLID Edition
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+yfinance>=1.0.0
+curl_cffi>=0.7.0
+pandas>=2.2.0
+numpy>=1.26.0
+python-multipart==0.0.9
+pytz>=2024.1
